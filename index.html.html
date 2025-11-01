@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investigación Sistemática vs Literaria - Dewey University</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .intro {
+            background: #f8f9fa;
+            padding: 25px;
+            border-left: 5px solid #2a5298;
+            margin-bottom: 40px;
+            border-radius: 5px;
+        }
+        
+        .intro h2 {
+            color: #1e3c72;
+            margin-bottom: 15px;
+        }
+        
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .card {
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        
+        .systematic {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            border: 2px solid #2196F3;
+        }
+        
+        .literary {
+            background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+            border: 2px solid #9c27b0;
+        }
+        
+        .card h3 {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .icon {
+            font-size: 1.5em;
+        }
+        
+        .systematic h3 {
+            color: #1565c0;
+        }
+        
+        .literary h3 {
+            color: #6a1b9a;
+        }
+        
+        .card h4 {
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        
+        .systematic h4 {
+            color: #1976d2;
+        }
+        
+        .literary h4 {
+            color: #7b1fa2;
+        }
+        
+        .card ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+        
+        .card li {
+            margin-bottom: 8px;
+        }
+        
+        .example-box {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 15px;
+            border-left: 4px solid currentColor;
+        }
+        
+        .systematic .example-box {
+            border-left-color: #2196F3;
+        }
+        
+        .literary .example-box {
+            border-left-color: #9c27b0;
+        }
+        
+        .example-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 1.05em;
+        }
+        
+        .table-comparison {
+            margin: 40px 0;
+            overflow-x: auto;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        th {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-size: 1.1em;
+        }
+        
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        tr:hover {
+            background: #f5f5f5;
+        }
+        
+        .healthcare-examples {
+            margin: 40px 0;
+        }
+        
+        .healthcare-examples h2 {
+            color: #1e3c72;
+            margin-bottom: 25px;
+            font-size: 2em;
+            text-align: center;
+        }
+        
+        .case-study {
+            background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border: 2px solid #ff9800;
+        }
+        
+        .case-study h3 {
+            color: #e65100;
+            margin-bottom: 15px;
+        }
+        
+        .key-points {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+            border-left: 5px solid #4caf50;
+        }
+        
+        .key-points h3 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+        }
+        
+        .key-points ul {
+            margin-left: 20px;
+        }
+        
+        .key-points li {
+            margin-bottom: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            .comparison {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔬 Investigación Sistemática vs Investigación Literaria</h1>
+            <p>Guía para Estudiantes de Ciencias de la Salud - Dewey University</p>
+        </div>
+        
+        <div class="content">
+            <div class="intro">
+                <h2>📚 ¿Por qué es importante entender esta diferencia?</h2>
+                <p>Como futuro profesional de la salud, necesitas dominar ambos tipos de investigación. La <strong>investigación sistemática</strong> te permitirá evaluar tratamientos y protocolos basados en evidencia, mientras que la <strong>investigación literaria</strong> te ayudará a revisar y analizar críticamente la literatura científica existente. Ambas son esenciales en enfermería y ciencias de la salud.</p>
+            </div>
+            
+            <div class="comparison">
+                <div class="card systematic">
+                    <h3><span class="icon">🔬</span>Investigación Sistemática</h3>
+                    
+                    <h4>🎯 Definición:</h4>
+                    <p>Método científico estructurado que genera <strong>nuevos conocimientos</strong> mediante la recolección y análisis de datos originales.</p>
+                    
+                    <h4>📊 Características:</h4>
+                    <ul>
+                        <li><strong>Empírica:</strong> Basada en observación y experimentación</li>
+                        <li><strong>Replicable:</strong> Otros pueden repetir el estudio</li>
+                        <li><strong>Cuantificable:</strong> Usa datos medibles</li>
+                        <li><strong>Objetiva:</strong> Minimiza sesgos personales</li>
+                        <li><strong>Controlada:</strong> Variables controladas cuidadosamente</li>
+                    </ul>
+                    
+                    <h4>🔍 Proceso:</h4>
+                    <ul>
+                        <li>1. Identificar problema de investigación</li>
+                        <li>2. Revisar literatura existente</li>
+                        <li>3. Formular hipótesis</li>
+                        <li>4. Diseñar metodología</li>
+                        <li>5. Recolectar datos</li>
+                        <li>6. Analizar resultados</li>
+                        <li>7. Sacar conclusiones</li>
+                    </ul>
+                    
+                    <div class="example-box">
+                        <div class="example-title">💉 Ejemplo en Enfermería:</div>
+                        <p><strong>Estudio clínico:</strong> "Efectividad de un nuevo protocolo de administración de insulina en pacientes diabéticos hospitalizados"</p>
+                        <ul>
+                            <li>Muestra: 200 pacientes diabéticos</li>
+                            <li>Método: Ensayo controlado aleatorizado</li>
+                            <li>Medición: Niveles de glucosa cada 4 horas</li>
+                            <li>Resultado: Datos numéricos y estadísticas</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="card literary">
+                    <h3><span class="icon">📖</span>Investigación Literaria</h3>
+                    
+                    <h4>🎯 Definición:</h4>
+                    <p>Análisis crítico y síntesis de <strong>literatura existente</strong> para comprender, interpretar y evaluar el conocimiento actual.</p>
+                    
+                    <h4>📊 Características:</h4>
+                    <ul>
+                        <li><strong>Analítica:</strong> Examina fuentes existentes</li>
+                        <li><strong>Sintética:</strong> Integra múltiples perspectivas</li>
+                        <li><strong>Crítica:</strong> Evalúa calidad y relevancia</li>
+                        <li><strong>Interpretativa:</strong> Extrae significados</li>
+                        <li><strong>Contextual:</strong> Considera el contexto histórico</li>
+                    </ul>
+                    
+                    <h4>🔍 Proceso:</h4>
+                    <ul>
+                        <li>1. Definir tema de revisión</li>
+                        <li>2. Buscar fuentes bibliográficas</li>
+                        <li>3. Seleccionar estudios relevantes</li>
+                        <li>4. Analizar críticamente cada fuente</li>
+                        <li>5. Identificar patrones y tendencias</li>
+                        <li>6. Sintetizar hallazgos</li>
+                        <li>7. Identificar vacíos de conocimiento</li>
+                    </ul>
+                    
+                    <div class="example-box">
+                        <div class="example-title">📚 Ejemplo en Enfermería:</div>
+                        <p><strong>Revisión literaria:</strong> "Análisis de las mejores prácticas de prevención de úlceras por presión en pacientes geriátricos según la literatura 2020-2024"</p>
+                        <ul>
+                            <li>Fuentes: 45 artículos científicos</li>
+                            <li>Método: Revisión sistemática de literatura</li>
+                            <li>Análisis: Comparación de protocolos</li>
+                            <li>Resultado: Síntesis de mejores prácticas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="table-comparison">
+                <h2 style="color: #1e3c72; margin-bottom: 20px; text-align: center;">📋 Comparación Rápida</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Aspecto</th>
+                            <th>Investigación Sistemática</th>
+                            <th>Investigación Literaria</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Propósito</strong></td>
+                            <td>Generar nuevo conocimiento</td>
+                            <td>Sintetizar conocimiento existente</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Datos</strong></td>
+                            <td>Primarios (recolectados directamente)</td>
+                            <td>Secundarios (de fuentes publicadas)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Metodología</strong></td>
+                            <td>Experimental, cuantitativa, cualitativa</td>
+                            <td>Analítica, crítica, interpretativa</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Resultado</strong></td>
+                            <td>Hallazgos originales y conclusiones</td>
+                            <td>Síntesis y recomendaciones</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tiempo</strong></td>
+                            <td>Generalmente más largo (meses/años)</td>
+                            <td>Variable (semanas/meses)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Costo</strong></td>
+                            <td>Más alto (recursos, equipo, personal)</td>
+                            <td>Más bajo (acceso a bases de datos)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="healthcare-examples">
+                <h2>🏥 Casos Prácticos en Ciencias de la Salud</h2>
+                
+                <div class="case-study">
+                    <h3>Caso 1: Prevención de Infecciones Nosocomiales</h3>
+                    <p><strong>🔬 Investigación Sistemática:</strong></p>
+                    <p>Realizar un estudio observacional en el Hospital de Dewey durante 6 meses para determinar si un nuevo protocolo de lavado de manos reduce las infecciones por MRSA. Se recolectan datos de 500 pacientes, comparando tasas de infección antes y después de implementar el protocolo.</p>
+                    
+                    <p style="margin-top: 15px;"><strong>📖 Investigación Literaria:</strong></p>
+                    <p>Revisar todos los estudios publicados en PubMed, CINAHL y Cochrane sobre protocolos de higiene de manos en hospitales (últimos 10 años). Analizar qué métodos han demostrado mayor efectividad según la evidencia disponible y crear recomendaciones basadas en estos hallazgos.</p>
+                </div>
+                
+                <div class="case-study">
+                    <h3>Caso 2: Manejo del Dolor en Pacientes Oncológicos</h3>
+                    <p><strong>🔬 Investigación Sistemática:</strong></p>
+                    <p>Conducir un ensayo clínico aleatorizado comparando dos regímenes de analgesia en 100 pacientes con cáncer terminal. Medir niveles de dolor usando la escala EVA cada 4 horas durante 2 semanas. Analizar estadísticamente cuál protocolo es más efectivo.</p>
+                    
+                    <p style="margin-top: 15px;"><strong>📖 Investigación Literaria:</strong></p>
+                    <p>Realizar una revisión sistemática de la literatura sobre estrategias de manejo del dolor en oncología. Examinar 60 estudios previos, identificar las intervenciones farmacológicas y no farmacológicas más efectivas, y crear guías de práctica clínica basadas en la evidencia acumulada.</p>
+                </div>
+                
+                <div class="case-study">
+                    <h3>Caso 3: Satisfacción del Paciente con Telesalud</h3>
+                    <p><strong>🔬 Investigación Sistemática:</strong></p>
+                    <p>Diseñar e implementar una encuesta cuantitativa a 300 pacientes que usaron servicios de telemedicina. Aplicar cuestionarios validados, recolectar datos demográficos, realizar análisis estadístico y determinar factores que influyen en la satisfacción.</p>
+                    
+                    <p style="margin-top: 15px;"><strong>📖 Investigación Literaria:</strong></p>
+                    <p>Analizar la literatura científica sobre telesalud publicada post-pandemia. Revisar estudios de satisfacción del paciente, identificar barreras y facilitadores, comparar modelos de implementación, y sintetizar recomendaciones para mejorar servicios de telemedicina.</p>
+                </div>
+            </div>
+            
+            <div class="key-points">
+                <h3>✅ Puntos Clave para Recordar</h3>
+                <ul>
+                    <li><strong>Ambas son esenciales:</strong> Como profesional de la salud necesitas saber hacer y leer ambos tipos de investigación.</li>
+                    <li><strong>Se complementan:</strong> La investigación literaria a menudo precede a la sistemática (revisas qué se sabe antes de hacer un estudio nuevo).</li>
+                    <li><strong>Enfermería basada en evidencia:</strong> Requiere combinar hallazgos de investigación sistemática con síntesis de literatura.</li>
+                    <li><strong>Diferentes en método, no en valor:</strong> Ninguna es "mejor" que la otra; cada una sirve propósitos específicos.</li>
+                    <li><strong>Tu rol:</strong> Como estudiante de Dewey University, desarrollarás habilidades en ambas para brindar cuidado de calidad.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
